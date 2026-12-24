@@ -1,0 +1,2 @@
+/usr/bin/ar qc libvr_platform.a CMakeFiles/vr_platform.dir/platform/linux/LinuxGraphicsContext.cc.o CMakeFiles/vr_platform.dir/platform/linux/LinuxPlatform.cc.o CMakeFiles/vr_platform.dir/platform/linux/LinuxRuntimeDiscovery.cc.o CMakeFiles/vr_platform.dir/platform/linux/LinuxSystemTelemetry.cc.o
+/usr/bin/ranlib libvr_platform.a

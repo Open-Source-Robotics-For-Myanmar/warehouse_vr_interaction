@@ -1,0 +1,2 @@
+/usr/bin/ar qc libvr_graphics_gl.a CMakeFiles/vr_graphics_gl.dir/graphics/opengl/OpenGLBackend.cc.o CMakeFiles/vr_graphics_gl.dir/graphics/opengl/TextureBlit.cc.o CMakeFiles/vr_graphics_gl.dir/graphics/opengl/TextureValidation.cc.o
+/usr/bin/ranlib libvr_graphics_gl.a

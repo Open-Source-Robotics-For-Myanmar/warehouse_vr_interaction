@@ -1,0 +1,576 @@
+Start testing: Dec 22 11:15 +0630
+----------------------------------------------------------
+8/19 Testing: PluginStateMachineTest
+8/19 Test: PluginStateMachineTest
+Command: "/home/zyme/vr_warehouse/openxr_developers/openxr_ws/VRRobotics/build_wayland/PluginStateMachineTest"
+Directory: /home/zyme/vr_warehouse/openxr_developers/openxr_ws/VRRobotics/build_wayland
+"PluginStateMachineTest" start time: Dec 22 11:15 +0630
+Output:
+----------------------------------------------------------
+PluginStateMachine tests passed
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"PluginStateMachineTest" end time: Dec 22 11:15 +0630
+"PluginStateMachineTest" time elapsed: 00:00:00
+----------------------------------------------------------
+
+10/19 Testing: OpenXRDriverTest
+10/19 Test: OpenXRDriverTest
+Command: "/home/zyme/vr_warehouse/openxr_developers/openxr_ws/VRRobotics/build_wayland/OpenXRDriverTest"
+Directory: /home/zyme/vr_warehouse/openxr_developers/openxr_ws/VRRobotics/build_wayland
+"OpenXRDriverTest" start time: Dec 22 11:15 +0630
+Output:
+----------------------------------------------------------
+[XRDevice] system 'mock system' -> device profile 'meta_quest_touch' (model not reported by the runtime)
+[XRInput] Action set ready for device profile 'meta_quest_touch' (12 inputs, profiles: /interaction_profiles/oculus/touch_controller)
+[XRRuntime] GLX Context Ready
+OpenGL Vendor: mock
+OpenGL Renderer: mock
+OpenGL Version: mock
+[XRInput] Action set attached, controller spaces ready
+[XRRuntime] OpenXR Session Created Successfully
+[XRRuntime] Eye 0 | Resolution: 2000x2400 | Image count: 2 | Format: 0x8058
+  Image[0] GL Texture ID: 10
+  Image[1] GL Texture ID: 11
+[XRRuntime] Eye 0 | Resolution: 2000x2400 | Image count: 2 | Format: 0x8058
+  Image[0] GL Texture ID: 10
+  Image[1] GL Texture ID: 11
+[XRRuntime] Eye 0 | Resolution: 2000x2400 | Image count: 2 | Format: 0x8058
+  Image[0] GL Texture ID: 10
+  Image[1] GL Texture ID: 11
+[XRRuntime] Eye 0 | Resolution: 2000x2400 | Image count: 2 | Format: 0x8058
+  Image[0] GL Texture ID: 10
+  Image[1] GL Texture ID: 11
+[XRRuntime] Eye 1 | Resolution: 2002x2402 | Image count: 2 | Format: 0x8058
+  Image[0] GL Texture ID: 20
+  Image[1] GL Texture ID: 21
+[XRRuntime] Stereo Swapchains Ready
+[XRRuntime] GLX Context Ready
+OpenGL Vendor: mock
+OpenGL Renderer: mock
+OpenGL Version: mock
+[XRInput] Action set attached, controller spaces ready
+[XRRuntime] OpenXR Session Created Successfully
+[XRRuntime] Eye 0 | Resolution: 2000x2400 | Image count: 2 | Format: 0x8c43
+  Image[0] GL Texture ID: 10
+  Image[1] GL Texture ID: 11
+[XRRuntime] Eye 1 | Resolution: 2002x2402 | Image count: 2 | Format: 0x8c43
+  Image[0] GL Texture ID: 20
+  Image[1] GL Texture ID: 21
+[XRRuntime] Stereo Swapchains Ready
+[XRDevice] system 'mock system' -> device profile 'meta_quest_touch' (model not reported by the runtime)
+[XRInput] Action set ready for device profile 'meta_quest_touch' (12 inputs, profiles: /interaction_profiles/oculus/touch_controller)
+[XRRuntime] GLX Context Ready
+OpenGL Vendor: mock
+OpenGL Renderer: mock
+OpenGL Version: mock
+[XRInput] Action set attached, controller spaces ready
+[XRRuntime] OpenXR Session Created Successfully
+[XRRuntime] Session state: 2
+[XRRuntime] Session started
+[XRRuntime] Eye 0 | Resolution: 2000x2400 | Image count: 2 | Format: 0x8c43
+  Image[0] GL Texture ID: 10
+  Image[1] GL Texture ID: 11
+[XRRuntime] Eye 1 | Resolution: 2002x2402 | Image count: 2 | Format: 0x8c43
+  Image[0] GL Texture ID: 20
+  Image[1] GL Texture ID: 21
+[XRRuntime] Stereo Swapchains Ready
+[XRInput] Left interaction profile: <none>
+[XRInput] Right interaction profile: <none>
+[XRInput] Left gripValid=1 grip=(0 0 0) aimValid=1 aim=(0 0 0) trigger=0 squeeze=0
+[XRInput] Right gripValid=1 grip=(0 0 0) aimValid=1 aim=(0 0 0) trigger=0 squeeze=0
+[XRTracking] Eye 0 | Gazebo Position: -3, -0, 2 | Roll: 0° | Pitch: -0° | Yaw: 0°
+[XRTracking] Eye 1 | Gazebo Position: -3, -1, 2 | Roll: 0° | Pitch: -0° | Yaw: 0°
+[XRRuntime] Stereo swapchain copy SUCCESS
+[XRRuntime] Stereo projection layer submitted
+[XRDevice] system 'mock system' -> device profile 'meta_quest_touch' (model not reported by the runtime)
+[XRInput] Action set ready for device profile 'meta_quest_touch' (12 inputs, profiles: /interaction_profiles/oculus/touch_controller)
+[XRRuntime] GLX Context Ready
+OpenGL Vendor: mock
+OpenGL Renderer: mock
+OpenGL Version: mock
+[XRInput] Action set attached, controller spaces ready
+[XRRuntime] OpenXR Session Created Successfully
+[XRRuntime] Session state: 2
+[XRRuntime] Session started
+[XRRuntime] Eye 0 | Resolution: 2000x2400 | Image count: 2 | Format: 0x8c43
+  Image[0] GL Texture ID: 10
+  Image[1] GL Texture ID: 11
+[XRRuntime] Eye 1 | Resolution: 2002x2402 | Image count: 2 | Format: 0x8c43
+  Image[0] GL Texture ID: 20
+  Image[1] GL Texture ID: 21
+[XRRuntime] Stereo Swapchains Ready
+[XRDevice] system 'mock system' -> device profile 'meta_quest_touch' (model not reported by the runtime)
+[XRInput] Action set ready for device profile 'meta_quest_touch' (12 inputs, profiles: /interaction_profiles/oculus/touch_controller)
+[XRRuntime] GLX Context Ready
+OpenGL Vendor: mock
+OpenGL Renderer: mock
+OpenGL Version: mock
+[XRInput] Action set attached, controller spaces ready
+[XRRuntime] OpenXR Session Created Successfully
+[XRRuntime] Session state: 2
+[XRRuntime] Session started
+[XRInput] Left interaction profile: <none>
+[XRInput] Right interaction profile: <none>
+[XRInput] Left gripValid=1 grip=(0 0 0) aimValid=1 aim=(0 0 0) trigger=0 squeeze=0
+[XRInput] Right gripValid=1 grip=(0 0 0) aimValid=1 aim=(0 0 0) trigger=0 squeeze=0
+[XRDevice] system 'mock system' -> device profile 'meta_quest_touch' (model not reported by the runtime)
+[XRInput] Action set ready for device profile 'meta_quest_touch' (12 inputs, profiles: /interaction_profiles/oculus/touch_controller)
+[XRRuntime] GLX Context Ready
+OpenGL Vendor: mock
+OpenGL Renderer: mock
+OpenGL Version: mock
+[XRInput] Action set attached, controller spaces ready
+[XRRuntime] OpenXR Session Created Successfully
+[XRRuntime] Session state: 2
+[XRRuntime] Session started
+[XRRuntime] Eye 0 | Resolution: 2000x2400 | Image count: 2 | Format: 0x8c43
+  Image[0] GL Texture ID: 10
+  Image[1] GL Texture ID: 11
+[XRRuntime] Eye 1 | Resolution: 2002x2402 | Image count: 2 | Format: 0x8c43
+  Image[0] GL Texture ID: 20
+  Image[1] GL Texture ID: 21
+[XRRuntime] Stereo Swapchains Ready
+[XRInput] Left interaction profile: <none>
+[XRInput] Right interaction profile: <none>
+[XRInput] Left gripValid=1 grip=(0 0 0) aimValid=1 aim=(0 0 0) trigger=0 squeeze=0
+[XRInput] Right gripValid=1 grip=(0 0 0) aimValid=1 aim=(0 0 0) trigger=0 squeeze=0
+[XRTracking] Eye 0 | Gazebo Position: -3, -0, 2 | Roll: 0° | Pitch: -0° | Yaw: 0°
+[XRTracking] Eye 1 | Gazebo Position: -3, -1, 2 | Roll: 0° | Pitch: -0° | Yaw: 0°
+[XRRuntime] Waiting for validated stereo camera textures
+[XRDevice] system 'mock system' -> device profile 'meta_quest_touch' (model not reported by the runtime)
+[XRInput] Action set ready for device profile 'meta_quest_touch' (12 inputs, profiles: /interaction_profiles/oculus/touch_controller)
+[XRRuntime] GLX Context Ready
+OpenGL Vendor: mock
+OpenGL Renderer: mock
+OpenGL Version: mock
+[XRInput] Action set attached, controller spaces ready
+[XRRuntime] OpenXR Session Created Successfully
+[XRRuntime] Session state: 2
+[XRRuntime] Session started
+[XRRuntime] Eye 0 | Resolution: 2000x2400 | Image count: 2 | Format: 0x8c43
+  Image[0] GL Texture ID: 10
+  Image[1] GL Texture ID: 11
+[XRRuntime] Eye 1 | Resolution: 2002x2402 | Image count: 2 | Format: 0x8c43
+  Image[0] GL Texture ID: 20
+  Image[1] GL Texture ID: 21
+[XRRuntime] Stereo Swapchains Ready
+[XRInput] Left interaction profile: <none>
+[XRInput] Right interaction profile: <none>
+[XRInput] Left gripValid=1 grip=(0 0 0) aimValid=1 aim=(0 0 0) trigger=0 squeeze=0
+[XRInput] Right gripValid=1 grip=(0 0 0) aimValid=1 aim=(0 0 0) trigger=0 squeeze=0
+[XRTracking] Eye 0 | Gazebo Position: -3, -0, 2 | Roll: 0° | Pitch: -0° | Yaw: 0°
+[XRTracking] Eye 1 | Gazebo Position: -3, -1, 2 | Roll: 0° | Pitch: -0° | Yaw: 0°
+[XRRuntime] Frame preparation failed: xrAcquireSwapchainImage failed for eye 1: -2
+[XRDevice] system 'mock system' -> device profile 'meta_quest_touch' (model not reported by the runtime)
+[XRInput] Action set ready for device profile 'meta_quest_touch' (12 inputs, profiles: /interaction_profiles/oculus/touch_controller)
+[XRRuntime] GLX Context Ready
+OpenGL Vendor: mock
+OpenGL Renderer: mock
+OpenGL Version: mock
+[XRInput] Action set attached, controller spaces ready
+[XRRuntime] OpenXR Session Created Successfully
+[XRRuntime] Session state: 2
+[XRRuntime] Session started
+[XRRuntime] Eye 0 | Resolution: 2000x2400 | Image count: 2 | Format: 0x8c43
+  Image[0] GL Texture ID: 10
+  Image[1] GL Texture ID: 11
+[XRRuntime] Eye 1 | Resolution: 2002x2402 | Image count: 2 | Format: 0x8c43
+  Image[0] GL Texture ID: 20
+  Image[1] GL Texture ID: 21
+[XRRuntime] Stereo Swapchains Ready
+[XRInput] Left interaction profile: <none>
+[XRInput] Right interaction profile: <none>
+[XRInput] Left gripValid=1 grip=(0 0 0) aimValid=1 aim=(0 0 0) trigger=0 squeeze=0
+[XRInput] Right gripValid=1 grip=(0 0 0) aimValid=1 aim=(0 0 0) trigger=0 squeeze=0
+[XRTracking] Eye 0 | Gazebo Position: -3, -0, 2 | Roll: 0° | Pitch: -0° | Yaw: 0°
+[XRTracking] Eye 1 | Gazebo Position: -3, -1, 2 | Roll: 0° | Pitch: -0° | Yaw: 0°
+[XRRuntime] Frame preparation failed: xrWaitSwapchainImage failed for eye 1: -2
+[XRDevice] system 'mock system' -> device profile 'meta_quest_touch' (model not reported by the runtime)
+[XRInput] Action set ready for device profile 'meta_quest_touch' (12 inputs, profiles: /interaction_profiles/oculus/touch_controller)
+[XRRuntime] GLX Context Ready
+OpenGL Vendor: mock
+OpenGL Renderer: mock
+OpenGL Version: mock
+[XRInput] Action set attached, controller spaces ready
+[XRRuntime] OpenXR Session Created Successfully
+[XRRuntime] Session state: 2
+[XRRuntime] Session started
+[XRRuntime] Eye 0 | Resolution: 2000x2400 | Image count: 2 | Format: 0x8c43
+  Image[0] GL Texture ID: 10
+  Image[1] GL Texture ID: 11
+[XRRuntime] Eye 1 | Resolution: 2002x2402 | Image count: 2 | Format: 0x8c43
+  Image[0] GL Texture ID: 20
+  Image[1] GL Texture ID: 21
+[XRRuntime] Stereo Swapchains Ready
+[XRInput] Left interaction profile: <none>
+[XRInput] Right interaction profile: <none>
+[XRInput] Left gripValid=1 grip=(0 0 0) aimValid=1 aim=(0 0 0) trigger=0 squeeze=0
+[XRInput] Right gripValid=1 grip=(0 0 0) aimValid=1 aim=(0 0 0) trigger=0 squeeze=0
+[XRTracking] Eye 0 | Gazebo Position: -3, -0, 2 | Roll: 0° | Pitch: -0° | Yaw: 0°
+[XRTracking] Eye 1 | Gazebo Position: -3, -1, 2 | Roll: 0° | Pitch: -0° | Yaw: 0°
+[XRRuntime] Frame preparation failed: xrWaitSwapchainImage failed for eye 1: 1
+[XRDevice] system 'mock system' -> device profile 'meta_quest_touch' (model not reported by the runtime)
+[XRInput] Action set ready for device profile 'meta_quest_touch' (12 inputs, profiles: /interaction_profiles/oculus/touch_controller)
+[XRRuntime] GLX Context Ready
+OpenGL Vendor: mock
+OpenGL Renderer: mock
+OpenGL Version: mock
+[XRInput] Action set attached, controller spaces ready
+[XRRuntime] OpenXR Session Created Successfully
+[XRRuntime] Session state: 2
+[XRRuntime] Session started
+[XRRuntime] Eye 0 | Resolution: 2000x2400 | Image count: 2 | Format: 0x8c43
+  Image[0] GL Texture ID: 10
+  Image[1] GL Texture ID: 11
+[XRRuntime] Eye 1 | Resolution: 2002x2402 | Image count: 2 | Format: 0x8c43
+  Image[0] GL Texture ID: 20
+  Image[1] GL Texture ID: 21
+[XRRuntime] Stereo Swapchains Ready
+[XRInput] Left interaction profile: <none>
+[XRInput] Right interaction profile: <none>
+[XRInput] Left gripValid=1 grip=(0 0 0) aimValid=1 aim=(0 0 0) trigger=0 squeeze=0
+[XRInput] Right gripValid=1 grip=(0 0 0) aimValid=1 aim=(0 0 0) trigger=0 squeeze=0
+[XRTracking] Eye 0 | Gazebo Position: -3, -0, 2 | Roll: 0° | Pitch: -0° | Yaw: 0°
+[XRTracking] Eye 1 | Gazebo Position: -3, -1, 2 | Roll: 0° | Pitch: -0° | Yaw: 0°
+[XRRuntime] Frame preparation failed: xrReleaseSwapchainImage failed for eye 1: -2
+[XRDevice] system 'mock system' -> device profile 'meta_quest_touch' (model not reported by the runtime)
+[XRInput] Action set ready for device profile 'meta_quest_touch' (12 inputs, profiles: /interaction_profiles/oculus/touch_controller)
+[XRRuntime] GLX Context Ready
+OpenGL Vendor: mock
+OpenGL Renderer: mock
+OpenGL Version: mock
+[XRInput] Action set attached, controller spaces ready
+[XRRuntime] OpenXR Session Created Successfully
+[XRRuntime] Session state: 2
+[XRRuntime] Session started
+[XRRuntime] Eye 0 | Resolution: 2000x2400 | Image count: 2 | Format: 0x8c43
+  Image[0] GL Texture ID: 10
+  Image[1] GL Texture ID: 11
+[XRRuntime] Eye 1 | Resolution: 2002x2402 | Image count: 2 | Format: 0x8c43
+  Image[0] GL Texture ID: 20
+  Image[1] GL Texture ID: 21
+[XRRuntime] Stereo Swapchains Ready
+[XRInput] Left interaction profile: <none>
+[XRInput] Right interaction profile: <none>
+[XRInput] Left gripValid=1 grip=(0 0 0) aimValid=1 aim=(0 0 0) trigger=0 squeeze=0
+[XRInput] Right gripValid=1 grip=(0 0 0) aimValid=1 aim=(0 0 0) trigger=0 squeeze=0
+[XRTracking] Eye 0 | Gazebo Position: -3, -0, 2 | Roll: 0° | Pitch: -0° | Yaw: 0°
+[XRTracking] Eye 1 | Gazebo Position: -3, -1, 2 | Roll: 0° | Pitch: -0° | Yaw: 0°
+[XRRuntime] Frame preparation failed: Invalid acquired image index for eye 0: 2
+[XRDevice] system 'mock system' -> device profile 'meta_quest_touch' (model not reported by the runtime)
+[XRInput] Action set ready for device profile 'meta_quest_touch' (12 inputs, profiles: /interaction_profiles/oculus/touch_controller)
+[XRRuntime] GLX Context Ready
+OpenGL Vendor: mock
+OpenGL Renderer: mock
+OpenGL Version: mock
+[XRInput] Action set attached, controller spaces ready
+[XRRuntime] OpenXR Session Created Successfully
+[XRRuntime] Session state: 2
+[XRRuntime] Session started
+[XRRuntime] Eye 0 | Resolution: 2000x2400 | Image count: 2 | Format: 0x8c43
+  Image[0] GL Texture ID: 10
+  Image[1] GL Texture ID: 11
+[XRRuntime] Eye 1 | Resolution: 2002x2402 | Image count: 2 | Format: 0x8c43
+  Image[0] GL Texture ID: 20
+  Image[1] GL Texture ID: 21
+[XRRuntime] Stereo Swapchains Ready
+[XRInput] Left interaction profile: <none>
+[XRInput] Right interaction profile: <none>
+[XRInput] Left gripValid=1 grip=(0 0 0) aimValid=1 aim=(0 0 0) trigger=0 squeeze=0
+[XRInput] Right gripValid=1 grip=(0 0 0) aimValid=1 aim=(0 0 0) trigger=0 squeeze=0
+[XRTracking] Eye 0 | Gazebo Position: -3, -0, 2 | Roll: 0° | Pitch: -0° | Yaw: 0°
+[XRTracking] Eye 1 | Gazebo Position: -3, -1, 2 | Roll: 0° | Pitch: -0° | Yaw: 0°
+[XRRuntime] Frame preparation failed: OpenGL framebuffer copy failed for eye 1
+[XRDevice] system 'mock system' -> device profile 'meta_quest_touch' (model not reported by the runtime)
+[XRInput] Action set ready for device profile 'meta_quest_touch' (12 inputs, profiles: /interaction_profiles/oculus/touch_controller)
+[XRRuntime] GLX Context Ready
+OpenGL Vendor: mock
+OpenGL Renderer: mock
+OpenGL Version: mock
+[XRInput] Action set attached, controller spaces ready
+[XRRuntime] OpenXR Session Created Successfully
+[XRRuntime] Session state: 2
+[XRRuntime] Session started
+[XRRuntime] Eye 0 | Resolution: 2000x2400 | Image count: 2 | Format: 0x8c43
+  Image[0] GL Texture ID: 10
+  Image[1] GL Texture ID: 11
+[XRRuntime] Eye 1 | Resolution: 2002x2402 | Image count: 2 | Format: 0x8c43
+  Image[0] GL Texture ID: 20
+  Image[1] GL Texture ID: 21
+[XRRuntime] Stereo Swapchains Ready
+[XRInput] Left interaction profile: <none>
+[XRInput] Right interaction profile: <none>
+[XRInput] Left gripValid=1 grip=(0 0 0) aimValid=1 aim=(0 0 0) trigger=0 squeeze=0
+[XRInput] Right gripValid=1 grip=(0 0 0) aimValid=1 aim=(0 0 0) trigger=0 squeeze=0
+[XRTracking] Eye 0 | Gazebo Position: -3, -0, 2 | Roll: 0° | Pitch: -0° | Yaw: 0°
+[XRTracking] Eye 1 | Gazebo Position: -3, -1, 2 | Roll: 0° | Pitch: -0° | Yaw: 0°
+[XRRuntime] Frame preparation failed: OpenGL framebuffer copy failed for eye 1
+xrReleaseSwapchainImage failed for eye 1: -2
+[XRDevice] system 'mock system' -> device profile 'meta_quest_touch' (model not reported by the runtime)
+[XRInput] Action set ready for device profile 'meta_quest_touch' (12 inputs, profiles: /interaction_profiles/oculus/touch_controller)
+[XRRuntime] GLX Context Ready
+OpenGL Vendor: mock
+OpenGL Renderer: mock
+OpenGL Version: mock
+[XRInput] Action set attached, controller spaces ready
+[XRRuntime] OpenXR Session Created Successfully
+[XRRuntime] Session state: 2
+[XRRuntime] Session started
+[XRRuntime] Eye 0 | Resolution: 2000x2400 | Image count: 2 | Format: 0x8c43
+  Image[0] GL Texture ID: 10
+  Image[1] GL Texture ID: 11
+[XRRuntime] Eye 1 | Resolution: 2002x2402 | Image count: 2 | Format: 0x8c43
+  Image[0] GL Texture ID: 20
+  Image[1] GL Texture ID: 21
+[XRRuntime] Stereo Swapchains Ready
+[XRInput] Left interaction profile: <none>
+[XRInput] Right interaction profile: <none>
+[XRInput] Left gripValid=1 grip=(0 0 0) aimValid=1 aim=(0 0 0) trigger=0 squeeze=0
+[XRInput] Right gripValid=1 grip=(0 0 0) aimValid=1 aim=(0 0 0) trigger=0 squeeze=0
+[XRTracking] Eye 0 | Gazebo Position: -3, -0, 2 | Roll: 0° | Pitch: -0° | Yaw: 0°
+[XRTracking] Eye 1 | Gazebo Position: -3, -1, 2 | Roll: 0° | Pitch: -0° | Yaw: 0°
+[XRRuntime] Frame preparation failed: OpenXR session graphics context is not current
+[XRDevice] system 'mock system' -> device profile 'meta_quest_touch' (model not reported by the runtime)
+[XRInput] Action set ready for device profile 'meta_quest_touch' (12 inputs, profiles: /interaction_profiles/oculus/touch_controller)
+[XRRuntime] GLX Context Ready
+OpenGL Vendor: mock
+OpenGL Renderer: mock
+OpenGL Version: mock
+[XRInput] Action set attached, controller spaces ready
+[XRRuntime] OpenXR Session Created Successfully
+[XRRuntime] Session state: 2
+[XRRuntime] Session started
+[XRRuntime] Eye 0 | Resolution: 2000x2400 | Image count: 2 | Format: 0x8c43
+  Image[0] GL Texture ID: 10
+  Image[1] GL Texture ID: 11
+[XRRuntime] Eye 1 | Resolution: 2002x2402 | Image count: 2 | Format: 0x8c43
+  Image[0] GL Texture ID: 20
+  Image[1] GL Texture ID: 21
+[XRRuntime] Stereo Swapchains Ready
+[XRInput] Left interaction profile: <none>
+[XRInput] Right interaction profile: <none>
+[XRInput] Left gripValid=1 grip=(0 0 0) aimValid=1 aim=(0 0 0) trigger=0 squeeze=0
+[XRInput] Right gripValid=1 grip=(0 0 0) aimValid=1 aim=(0 0 0) trigger=0 squeeze=0
+[XRTracking] Eye 0 | Gazebo Position: -3, -0, 2 | Roll: 0° | Pitch: -0° | Yaw: 0°
+[XRTracking] Eye 1 | Gazebo Position: -3, -1, 2 | Roll: 0° | Pitch: -0° | Yaw: 0°
+[XRRuntime] Frame preparation failed: xrAcquireSwapchainImage failed for eye 1: -2
+[XRDevice] system 'mock system' -> device profile 'meta_quest_touch' (model not reported by the runtime)
+[XRInput] Action set ready for device profile 'meta_quest_touch' (12 inputs, profiles: /interaction_profiles/oculus/touch_controller)
+[XRRuntime] GLX Context Ready
+OpenGL Vendor: mock
+OpenGL Renderer: mock
+OpenGL Version: mock
+[XRInput] Action set attached, controller spaces ready
+[XRRuntime] OpenXR Session Created Successfully
+[XRRuntime] Session state: 2
+[XRRuntime] Session started
+[XRRuntime] Eye 0 | Resolution: 2000x2400 | Image count: 2 | Format: 0x8c43
+  Image[0] GL Texture ID: 10
+  Image[1] GL Texture ID: 11
+[XRRuntime] Eye 1 | Resolution: 2002x2402 | Image count: 2 | Format: 0x8c43
+  Image[0] GL Texture ID: 20
+  Image[1] GL Texture ID: 21
+[XRRuntime] Stereo Swapchains Ready
+[XRInput] Left interaction profile: <none>
+[XRInput] Right interaction profile: <none>
+[XRInput] Left gripValid=1 grip=(0 0 0) aimValid=1 aim=(0 0 0) trigger=0 squeeze=0
+[XRInput] Right gripValid=1 grip=(0 0 0) aimValid=1 aim=(0 0 0) trigger=0 squeeze=0
+[XRRuntime] Frame preparation failed: xrLocateViews failed: -2
+[XRDevice] system 'mock system' -> device profile 'meta_quest_touch' (model not reported by the runtime)
+[XRInput] Action set ready for device profile 'meta_quest_touch' (12 inputs, profiles: /interaction_profiles/oculus/touch_controller)
+[XRRuntime] GLX Context Ready
+OpenGL Vendor: mock
+OpenGL Renderer: mock
+OpenGL Version: mock
+[XRInput] Action set attached, controller spaces ready
+[XRRuntime] OpenXR Session Created Successfully
+[XRRuntime] Session state: 2
+[XRRuntime] Session started
+[XRRuntime] Eye 0 | Resolution: 2000x2400 | Image count: 2 | Format: 0x8c43
+  Image[0] GL Texture ID: 10
+  Image[1] GL Texture ID: 11
+[XRRuntime] Eye 1 | Resolution: 2002x2402 | Image count: 2 | Format: 0x8c43
+  Image[0] GL Texture ID: 20
+  Image[1] GL Texture ID: 21
+[XRRuntime] Stereo Swapchains Ready
+[XRInput] Left interaction profile: <none>
+[XRInput] Right interaction profile: <none>
+[XRInput] Left gripValid=1 grip=(0 0 0) aimValid=1 aim=(0 0 0) trigger=0 squeeze=0
+[XRInput] Right gripValid=1 grip=(0 0 0) aimValid=1 aim=(0 0 0) trigger=0 squeeze=0
+[XRRuntime] Frame preparation failed: Unexpected OpenXR view count: 1
+[XRDevice] system 'mock system' -> device profile 'meta_quest_touch' (model not reported by the runtime)
+[XRInput] Action set ready for device profile 'meta_quest_touch' (12 inputs, profiles: /interaction_profiles/oculus/touch_controller)
+[XRRuntime] GLX Context Ready
+OpenGL Vendor: mock
+OpenGL Renderer: mock
+OpenGL Version: mock
+[XRInput] Action set attached, controller spaces ready
+[XRRuntime] OpenXR Session Created Successfully
+[XRRuntime] Session state: 2
+[XRRuntime] Session started
+[XRRuntime] Eye 0 | Resolution: 2000x2400 | Image count: 2 | Format: 0x8c43
+  Image[0] GL Texture ID: 10
+  Image[1] GL Texture ID: 11
+[XRRuntime] Eye 1 | Resolution: 2002x2402 | Image count: 2 | Format: 0x8c43
+  Image[0] GL Texture ID: 20
+  Image[1] GL Texture ID: 21
+[XRRuntime] Stereo Swapchains Ready
+[XRInput] Left interaction profile: <none>
+[XRInput] Right interaction profile: <none>
+[XRInput] Left gripValid=1 grip=(0 0 0) aimValid=1 aim=(0 0 0) trigger=0 squeeze=0
+[XRInput] Right gripValid=1 grip=(0 0 0) aimValid=1 aim=(0 0 0) trigger=0 squeeze=0
+[XRRuntime] Tracking unavailable; projection skipped
+[XRRuntime] Waiting for validated stereo camera textures
+[XRRuntime] Stereo swapchain copy SUCCESS
+[XRRuntime] Stereo projection layer submitted
+[XRDevice] system 'mock system' -> device profile 'meta_quest_touch' (model not reported by the runtime)
+[XRInput] Action set ready for device profile 'meta_quest_touch' (12 inputs, profiles: /interaction_profiles/oculus/touch_controller)
+[XRRuntime] GLX Context Ready
+OpenGL Vendor: mock
+OpenGL Renderer: mock
+OpenGL Version: mock
+[XRInput] Action set attached, controller spaces ready
+[XRRuntime] OpenXR Session Created Successfully
+[XRRuntime] Session state: 2
+[XRRuntime] Session started
+[XRRuntime] Eye 0 | Resolution: 2000x2400 | Image count: 2 | Format: 0x8c43
+  Image[0] GL Texture ID: 10
+  Image[1] GL Texture ID: 11
+[XRRuntime] Eye 1 | Resolution: 2002x2402 | Image count: 2 | Format: 0x8c43
+  Image[0] GL Texture ID: 20
+  Image[1] GL Texture ID: 21
+[XRRuntime] Stereo Swapchains Ready
+[XRInput] Left interaction profile: <none>
+[XRInput] Right interaction profile: <none>
+[XRInput] Left gripValid=1 grip=(0 0 0) aimValid=1 aim=(0 0 0) trigger=0 squeeze=0
+[XRInput] Right gripValid=1 grip=(0 0 0) aimValid=1 aim=(0 0 0) trigger=0 squeeze=0
+[XRRuntime] Tracking unavailable; projection skipped
+[XRRuntime] Waiting for validated stereo camera textures
+[XRRuntime] Stereo swapchain copy SUCCESS
+[XRRuntime] Stereo projection layer submitted
+[XRDevice] system 'mock system' -> device profile 'meta_quest_touch' (model not reported by the runtime)
+[XRInput] Action set ready for device profile 'meta_quest_touch' (12 inputs, profiles: /interaction_profiles/oculus/touch_controller)
+[XRRuntime] GLX Context Ready
+OpenGL Vendor: mock
+OpenGL Renderer: mock
+OpenGL Version: mock
+[XRInput] Action set attached, controller spaces ready
+[XRRuntime] OpenXR Session Created Successfully
+[XRRuntime] Session state: 2
+[XRRuntime] Session started
+[XRRuntime] Eye 0 | Resolution: 2000x2400 | Image count: 2 | Format: 0x8c43
+  Image[0] GL Texture ID: 10
+  Image[1] GL Texture ID: 11
+[XRRuntime] Eye 1 | Resolution: 2002x2402 | Image count: 2 | Format: 0x8c43
+  Image[0] GL Texture ID: 20
+  Image[1] GL Texture ID: 21
+[XRRuntime] Stereo Swapchains Ready
+[XRInput] Left interaction profile: <none>
+[XRInput] Right interaction profile: <none>
+[XRInput] Left gripValid=1 grip=(0 0 0) aimValid=1 aim=(0 0 0) trigger=0 squeeze=0
+[XRInput] Right gripValid=1 grip=(0 0 0) aimValid=1 aim=(0 0 0) trigger=0 squeeze=0
+[XRTracking] Eye 0 | Gazebo Position: -3, -0, 2 | Roll: 0° | Pitch: -0° | Yaw: 0°
+[XRTracking] Eye 1 | Gazebo Position: -3, -1, 2 | Roll: 0° | Pitch: -0° | Yaw: 0°
+[XRRuntime] Stereo swapchain copy SUCCESS
+[XRDevice] system 'mock system' -> device profile 'meta_quest_touch' (model not reported by the runtime)
+[XRInput] Action set ready for device profile 'meta_quest_touch' (12 inputs, profiles: /interaction_profiles/oculus/touch_controller)
+[XRRuntime] GLX Context Ready
+OpenGL Vendor: mock
+OpenGL Renderer: mock
+OpenGL Version: mock
+[XRInput] Action set attached, controller spaces ready
+[XRRuntime] OpenXR Session Created Successfully
+[XRRuntime] Session state: 2
+[XRRuntime] Session started
+[XRRuntime] Eye 0 | Resolution: 2000x2400 | Image count: 2 | Format: 0x8c43
+  Image[0] GL Texture ID: 10
+  Image[1] GL Texture ID: 11
+[XRRuntime] Eye 1 | Resolution: 2002x2402 | Image count: 2 | Format: 0x8c43
+  Image[0] GL Texture ID: 20
+  Image[1] GL Texture ID: 21
+[XRRuntime] Stereo Swapchains Ready
+[XRInput] Left interaction profile: <none>
+[XRInput] Right interaction profile: <none>
+[XRInput] Left gripValid=1 grip=(0 0 0) aimValid=1 aim=(0 0 0) trigger=0 squeeze=0
+[XRInput] Right gripValid=1 grip=(0 0 0) aimValid=1 aim=(0 0 0) trigger=0 squeeze=0
+[XRTracking] Eye 0 | Gazebo Position: -3, -0, 2 | Roll: 0° | Pitch: -0° | Yaw: 0°
+[XRTracking] Eye 1 | Gazebo Position: -3, -1, 2 | Roll: 0° | Pitch: -0° | Yaw: 0°
+[XRRuntime] Stereo swapchain copy SUCCESS
+[XRRuntime] Stereo projection layer submitted
+[XRRuntime] Tracking unavailable; projection skipped
+[XRRuntime] Waiting for validated stereo camera textures
+[XRDevice] system 'mock system' -> device profile 'meta_quest_touch' (model not reported by the runtime)
+[XRInput] Action set ready for device profile 'meta_quest_touch' (12 inputs, profiles: /interaction_profiles/oculus/touch_controller)
+[XRRuntime] GLX Context Ready
+OpenGL Vendor: mock
+OpenGL Renderer: mock
+OpenGL Version: mock
+[XRInput] Action set attached, controller spaces ready
+[XRRuntime] OpenXR Session Created Successfully
+[XRRuntime] Session state: 2
+[XRRuntime] Session started
+[XRRuntime] Eye 0 | Resolution: 2000x2400 | Image count: 2 | Format: 0x8c43
+  Image[0] GL Texture ID: 10
+  Image[1] GL Texture ID: 11
+[XRRuntime] Eye 1 | Resolution: 2002x2402 | Image count: 2 | Format: 0x8c43
+  Image[0] GL Texture ID: 20
+  Image[1] GL Texture ID: 21
+[XRRuntime] Stereo Swapchains Ready
+[XRDevice] system 'mock system' -> device profile 'meta_quest_touch' (model not reported by the runtime)
+[XRInput] Action set ready for device profile 'meta_quest_touch' (12 inputs, profiles: /interaction_profiles/oculus/touch_controller)
+[XRRuntime] GLX Context Ready
+OpenGL Vendor: mock
+OpenGL Renderer: mock
+OpenGL Version: mock
+[XRInput] Action set attached, controller spaces ready
+[XRRuntime] OpenXR Session Created Successfully
+[XRRuntime] Session state: 2
+[XRRuntime] Session started
+[XRRuntime] Eye 0 | Resolution: 2000x2400 | Image count: 2 | Format: 0x8c43
+  Image[0] GL Texture ID: 10
+  Image[1] GL Texture ID: 11
+[XRRuntime] Eye 1 | Resolution: 2002x2402 | Image count: 2 | Format: 0x8c43
+  Image[0] GL Texture ID: 20
+  Image[1] GL Texture ID: 21
+[XRRuntime] Stereo Swapchains Ready
+[XRInput] Left interaction profile: <none>
+[XRInput] Right interaction profile: <none>
+[XRInput] Left gripValid=1 grip=(0 0 0) aimValid=1 aim=(0 0 0) trigger=0 squeeze=0
+[XRInput] Right gripValid=1 grip=(0 0 0) aimValid=1 aim=(0 0 0) trigger=0 squeeze=0
+[XRTracking] Eye 0 | Gazebo Position: -3, -0, 2 | Roll: 0° | Pitch: -0° | Yaw: 0°
+[XRTracking] Eye 1 | Gazebo Position: -3, -1, 2 | Roll: 0° | Pitch: -0° | Yaw: 0°
+[XRRuntime] Frame preparation failed: Gazebo tracked camera update failed
+[XRDevice] system 'mock system' -> device profile 'meta_quest_touch' (model not reported by the runtime)
+[XRInput] Action set ready for device profile 'meta_quest_touch' (12 inputs, profiles: /interaction_profiles/oculus/touch_controller /interaction_profiles/meta/touch_controller_plus)
+Swapchain lifecycle tests passed
+<end of output>
+Test time =   0.01 sec
+----------------------------------------------------------
+Test Passed.
+"OpenXRDriverTest" end time: Dec 22 11:15 +0630
+"OpenXRDriverTest" time elapsed: 00:00:00
+----------------------------------------------------------
+
+18/19 Testing: VRRenderLoopAsyncTest
+18/19 Test: VRRenderLoopAsyncTest
+Command: "/home/zyme/vr_warehouse/openxr_developers/openxr_ws/VRRobotics/build_wayland/VRRenderLoopAsyncTest"
+Directory: /home/zyme/vr_warehouse/openxr_developers/openxr_ws/VRRobotics/build_wayland
+"VRRenderLoopAsyncTest" start time: Dec 22 11:15 +0630
+Output:
+----------------------------------------------------------
+[XRPlugin] Idle -> RuntimeChecked
+[XRPlugin] Idle -> RuntimeChecked
+[XRPlugin] RuntimeChecked -> SessionStarting
+OpenXR initialization stays off the render loop; session creation stays on it
+<end of output>
+Test time =   0.04 sec
+----------------------------------------------------------
+Test Passed.
+"VRRenderLoopAsyncTest" end time: Dec 22 11:15 +0630
+"VRRenderLoopAsyncTest" time elapsed: 00:00:00
+----------------------------------------------------------
+
+End testing: Dec 22 11:15 +0630
