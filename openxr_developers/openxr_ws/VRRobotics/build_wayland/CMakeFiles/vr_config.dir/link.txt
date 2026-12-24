@@ -1,2 +1,0 @@
-/usr/bin/ar qc libvr_config.a CMakeFiles/vr_config.dir/config/LegacyControlsConf.cc.o CMakeFiles/vr_config.dir/config/ProfileLoader.cc.o CMakeFiles/vr_config.dir/config/ProfileValidator.cc.o CMakeFiles/vr_config.dir/config/RequirementChecker.cc.o CMakeFiles/vr_config.dir/config/Settings.cc.o
-/usr/bin/ranlib libvr_config.a

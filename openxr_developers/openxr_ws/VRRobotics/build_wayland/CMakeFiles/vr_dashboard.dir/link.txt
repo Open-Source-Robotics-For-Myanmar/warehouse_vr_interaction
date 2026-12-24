@@ -1,2 +1,0 @@
-/usr/bin/ar qc libvr_dashboard.a CMakeFiles/vr_dashboard.dir/core/visualization/dashboard/Dashboard.cc.o CMakeFiles/vr_dashboard.dir/core/visualization/dashboard/DashboardRenderer.cc.o CMakeFiles/vr_dashboard.dir/core/visualization/dashboard/RobotTelemetrySource.cc.o
-/usr/bin/ranlib libvr_dashboard.a

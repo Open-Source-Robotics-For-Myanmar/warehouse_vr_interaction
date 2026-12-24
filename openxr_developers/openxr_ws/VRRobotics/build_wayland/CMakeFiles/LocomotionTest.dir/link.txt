@@ -1,1 +1,0 @@
-/usr/bin/c++ -O3 -DNDEBUG CMakeFiles/LocomotionTest.dir/tests/unit/LocomotionTest.cc.o -o LocomotionTest  -Wl,-rpath,/opt/ros/jazzy/opt/gz_math_vendor/lib:/opt/ros/jazzy/opt/gz_utils_vendor/lib libvr_core.a /opt/ros/jazzy/opt/gz_math_vendor/lib/libgz-math7.so.7.7.0 /opt/ros/jazzy/opt/gz_utils_vendor/lib/libgz-utils2.so.2.2.1 
