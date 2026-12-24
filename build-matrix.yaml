@@ -1,0 +1,32 @@
+version: 1
+
+app:
+  name: warehouse_vr_interaction
+  launcher: run_autonomous.py
+  simulation_launcher: Autonomous-Warehouse-Simulation/loading_dock_warehouse/auto_pick_and_place.py
+  dependencies_file: dependencies.yaml
+
+defaults:
+  os: ubuntu-24.04
+  arch: x86_64
+  base_image: romrobotics/jazzy_desktop:base
+  ros_distro: jazzy
+  gazebo_distro: harmonic
+  python: "3"
+  user: mr_robot
+  uid: 1000
+  gid: 1000
+
+targets:
+  - id: ubuntu24
+    os: ubuntu-24.04
+    arch: x86_64
+    base_image: romrobotics/jazzy_desktop:base
+    image: romrobotics/warehouse_vr_interaction_builder:ubuntu24
+    ros_distro: jazzy
+    gazebo_distro: harmonic
+    build_script: .docker/build_image_ubuntu_24.sh
+    app_script: .docker/build_app_ubuntu_24.sh
+    dockerfile: .docker/Dockerfile
+    packager: tar.gz
+    output: build/ubuntu24/warehouse_vr_interaction-ubuntu24.tar.gz

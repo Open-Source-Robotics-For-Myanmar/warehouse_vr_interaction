@@ -1,0 +1,5 @@
+# Build context is .docker/. Keep documentation and cached artifacts out.
+**/*.md
+dl
+__pycache__
+*.pyc
