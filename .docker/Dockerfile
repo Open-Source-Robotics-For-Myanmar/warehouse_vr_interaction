@@ -26,21 +26,11 @@ ENV DEBIAN_FRONTEND=noninteractive \
 
 SHELL ["/bin/bash", "-o", "pipefail", "-c"]
 
-# ---- 1. Base utilities, Python imaging, and headless/software GUI libs -----
-RUN mkdir -p /var/lib/apt/lists/partial \
-    && apt-get -o Acquire::Retries=5 update \
-    && apt-get -o Acquire::Retries=5 install -y --no-install-recommends \
-        ca-certificates curl wget git gnupg lsb-release sudo file tar \
-        python3-pil python3-yaml iproute2 procps \
-        libopenxr-dev libyaml-cpp-dev \
-        qtbase5-dev qtdeclarative5-dev qtquickcontrols2-5-dev \
-        libx11-dev libxrandr-dev libgl1-mesa-dev libegl1-mesa-dev \
-        libgl1 libegl1 libgl1-mesa-dri libxkbcommon-x11-0 \
-    && rm -rf /var/lib/apt/lists/*
-
-# ---- 2. ROS 2 Jazzy packages used by the warehouse stack --------------------
+# ---- 1. Base utilities, ROS 2 Jazzy, and Nav2/Gazebo packages --------------
 # Use the ROS apt source already present in the base image; add it only when
-# a derived base image does not provide it.
+# a derived base image does not provide it. One apt update for all packages
+# avoids repeated downloads on slow/flaky links. The final install upgrades
+# ros-jazzy-diagnostic-updater to 4.2.7, which nav2_lifecycle_manager needs.
 RUN set -eux; \
     if ! compgen -G "/etc/apt/sources.list.d/ros2*.list" >/dev/null \
        && ! compgen -G "/etc/apt/sources.list.d/ros2*.sources" >/dev/null; then \
@@ -49,23 +39,30 @@ RUN set -eux; \
         echo "deb [arch=$(dpkg --print-architecture) signed-by=/usr/share/keyrings/ros-archive-keyring.gpg] http://packages.ros.org/ros2/ubuntu $(. /etc/os-release && echo "${UBUNTU_CODENAME}") main" \
             > /etc/apt/sources.list.d/ros2.list; \
     fi; \
-    apt-get -o Acquire::Retries=5 update; \
-    apt-get -o Acquire::Retries=5 install -y --no-install-recommends \
+    mkdir -p /var/lib/apt/lists/partial; \
+    for attempt in 1 2 3; do \
+        apt-get -o Acquire::ForceIPv4=true -o Acquire::Retries=5 \
+            -o Acquire::http::Timeout=120 update --error-on=any && break; \
+        [ "${attempt}" = "3" ] && exit 1; \
+        sleep 5; \
+    done; \
+    apt-get -o Acquire::ForceIPv4=true -o Acquire::Retries=5 \
+        -o Acquire::http::Timeout=120 install -y --no-install-recommends \
+        ca-certificates curl wget git gnupg lsb-release sudo file tar \
+        python3-pil python3-yaml iproute2 procps \
+        libopenxr-dev libyaml-cpp-dev \
+        qtbase5-dev qtdeclarative5-dev qtquickcontrols2-5-dev \
+        libx11-dev libxrandr-dev libgl1-mesa-dev libegl1-mesa-dev \
+        libgl1 libegl1 libgl1-mesa-dri libxkbcommon-x11-0 \
         ros-jazzy-ros-gz \
         ros-jazzy-navigation2 \
         ros-jazzy-nav2-bringup \
         ros-jazzy-slam-toolbox \
         ros-jazzy-rmw-fastrtps-cpp; \
+    apt-get -o Acquire::ForceIPv4=true -o Acquire::Retries=5 \
+        -o Acquire::http::Timeout=120 install -y --no-install-recommends \
+        --only-upgrade ros-jazzy-diagnostic-updater; \
     rm -rf /var/lib/apt/lists/*
-
-# ---- 2b. Keep base-image ROS libraries ABI-matched to newer nav2 packages ----
-# The base image can carry an older diagnostic_updater than the nav2 packages
-# installed above. nav2_lifecycle_manager then fails with an undefined
-# diagnostic_updater::Updater constructor symbol before Nav2 can activate.
-RUN apt-get -o Acquire::Retries=5 update \
-    && apt-get -o Acquire::Retries=5 install -y --no-install-recommends \
-        --only-upgrade ros-jazzy-diagnostic-updater \
-    && rm -rf /var/lib/apt/lists/*
 
 # ---- 3. Shell profile: source ROS 2 Jazzy for login shells ------------------
 RUN printf '%s\n' 'source /opt/ros/jazzy/setup.bash' \
