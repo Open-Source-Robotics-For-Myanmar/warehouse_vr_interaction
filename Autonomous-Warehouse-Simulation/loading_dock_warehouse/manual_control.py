@@ -74,7 +74,10 @@ def main():
     topics=['/forklift/cmd_vel@geometry_msgs/msg/Twist]gz.msgs.Twist',
             '/forklift/lift_cmd@std_msgs/msg/Float64]gz.msgs.Double',
             '/forklift/joint_states@sensor_msgs/msg/JointState[gz.msgs.Model']
-    topics+=['/trial/'+n+'/pose@tf2_msgs/msg/TFMessage[gz.msgs.Pose_V' for n in ['warehouse_forklift','pallet','test_box']]
+    topics+=['/model/'+n+'/pose@tf2_msgs/msg/TFMessage[gz.msgs.Pose_V' for n in ['warehouse_forklift','pallet','test_box']]
+    topics+=['--ros-args']
+    for n in ['warehouse_forklift','pallet','test_box']:
+        topics+=['-r','/model/'+n+'/pose:=/trial/'+n+'/pose']
     gazebo=bridge=node=None;rc=0
     with (logs/'gazebo_manual.log').open('w',encoding='utf-8') as log:
         try:

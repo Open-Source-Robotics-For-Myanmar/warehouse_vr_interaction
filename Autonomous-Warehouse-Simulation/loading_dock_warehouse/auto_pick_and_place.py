@@ -1201,7 +1201,11 @@ def main():
                     self.model_names[n] = n
                     self.create_subscription(TFMessage, '/trial/'+n+'/pose',
                                              lambda msg, name=n: self.on_pose(name,msg), qos_profile_sensor_data)
-                bridge_topics = ['/trial/'+n+'/pose@tf2_msgs/msg/TFMessage[gz.msgs.Pose_V' for n in new_names]
+                bridge_topics = [f'/model/{n}/pose@tf2_msgs/msg/TFMessage[gz.msgs.Pose_V'
+                                 for n in new_names]
+                bridge_topics.append('--ros-args')
+                for n in new_names:
+                    bridge_topics += ['-r', f'/model/{n}/pose:=/trial/{n}/pose']
                 process = subprocess.Popen(['ros2','run','ros_gz_bridge','parameter_bridge', *bridge_topics],
                                            stdout=log, stderr=subprocess.STDOUT, start_new_session=True)
                 self.processes.append(process)
@@ -1439,7 +1443,9 @@ def main():
     topics = ['/forklift/joint_states@sensor_msgs/msg/JointState[gz.msgs.Model']
     if v2:
         topics.append('/forklift/mast_cmd@std_msgs/msg/Float64]gz.msgs.Double')
-    topics += ['/trial/'+name+'/pose@tf2_msgs/msg/TFMessage[gz.msgs.Pose_V' for name in names]
+    # PosePublisher always publishes /model/<name>/pose; the bridge remaps
+    # those to the /trial/<name>/pose topics subscribed by Trial.
+    topics += [f'/model/{name}/pose@tf2_msgs/msg/TFMessage[gz.msgs.Pose_V' for name in names]
     if navigation_enabled:
         topics.append('/forklift/odom@nav_msgs/msg/Odometry[gz.msgs.Odometry')
     if live_dashboard:
@@ -1528,8 +1534,11 @@ def main():
             if gazebo_commands is None and not args.sensor_check:
                 topics.extend([f'{DRIVE_COMMAND_TOPIC}@geometry_msgs/msg/Twist]gz.msgs.Twist',
                                f'{LIFT_COMMAND_TOPIC}@std_msgs/msg/Float64]gz.msgs.Double'])
+            topics.append('--ros-args')
+            for name in names:
+                topics += ['-r', f'/model/{name}/pose:=/trial/{name}/pose']
             if live_dashboard:
-                topics += ['--ros-args', '-r', f'{clock}:=/clock']
+                topics += ['-r', f'{clock}:=/clock']
             bridge = subprocess.Popen(['ros2','run','ros_gz_bridge','parameter_bridge']+topics,
                                       stdout=log, stderr=subprocess.STDOUT, start_new_session=True)
             if live_dashboard:

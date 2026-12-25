@@ -1250,7 +1250,6 @@
         <use_pose_vector_msg>true</use_pose_vector_msg>
         <static_publisher>false</static_publisher>
         <update_frequency>30</update_frequency>
-        <topic>/forklift_v2/pose</topic>
       </plugin>
     </model>
     <model name="empty_reference_rack">

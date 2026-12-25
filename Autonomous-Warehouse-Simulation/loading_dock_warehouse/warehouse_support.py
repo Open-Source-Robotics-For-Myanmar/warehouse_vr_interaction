@@ -133,7 +133,10 @@ def prepare_world(source, destination, straight_test=False, tracked_models=None,
         if model is None:
             raise RuntimeError('World is missing ' + name)
         p = ET.SubElement(model, 'plugin', filename='gz-sim-pose-publisher-system', name='gz::sim::systems::PosePublisher')
-        params = {'publish_model_pose': 'true', 'publish_link_pose': 'false', 'publish_nested_model_pose': 'false', 'publish_visual_pose': 'false', 'publish_collision_pose': 'false', 'publish_sensor_pose': 'false', 'use_pose_vector_msg': 'true', 'static_publisher': 'false', 'update_frequency': '30', 'topic': '/trial/' + name + '/pose'}
+        # Gazebo's PosePublisher has no configurable topic parameter; it always
+        # publishes /model/<model_name>/pose. The bridge remaps that onto the
+        # ROS /trial/<model>/pose contract used by the mission node.
+        params = {'publish_model_pose': 'true', 'publish_link_pose': 'false', 'publish_nested_model_pose': 'false', 'publish_visual_pose': 'false', 'publish_collision_pose': 'false', 'publish_sensor_pose': 'false', 'use_pose_vector_msg': 'true', 'static_publisher': 'false', 'update_frequency': '30'}
         for key, value in params.items():
             ET.SubElement(p, key).text = value
     ET.indent(tree, space='  ')

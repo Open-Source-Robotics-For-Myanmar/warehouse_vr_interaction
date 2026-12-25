@@ -74,7 +74,7 @@ def shelf_models(load, assets, *, parked):
         static.text='true' if parked else 'false'
         if not parked:
             from build_forklift_v2_lift_test import add_pose_publisher
-            add_pose_publisher(item,'/trial/'+load[key]+'/pose')
+            add_pose_publisher(item)
         yield item
 
 

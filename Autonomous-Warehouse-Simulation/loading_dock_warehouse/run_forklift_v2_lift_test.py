@@ -531,13 +531,18 @@ def main():
         PREFIX + '/mast_cmd@std_msgs/msg/Float64]gz.msgs.Double',
         PREFIX + '/carriage_cmd@std_msgs/msg/Float64]gz.msgs.Double',
         PREFIX + '/joint_states@sensor_msgs/msg/JointState[gz.msgs.Model',
-        PREFIX + '/pose@tf2_msgs/msg/TFMessage[gz.msgs.Pose_V',
+        f'/model/{MODEL_NAME}/pose@tf2_msgs/msg/TFMessage[gz.msgs.Pose_V',
+        f'/world/{world_name}/clock@rosgraph_msgs/msg/Clock[gz.msgs.Clock',
+        '--ros-args', '-r', f'/model/{MODEL_NAME}/pose:={PREFIX}/pose',
+        '-r', f'/world/{world_name}/clock:=/clock',
     ]
     if args.loaded:
-        bridges.extend([PREFIX+'/pallet_pose@tf2_msgs/msg/TFMessage[gz.msgs.Pose_V',
-                        PREFIX+'/box_pose@tf2_msgs/msg/TFMessage[gz.msgs.Pose_V'])
-    bridges.extend([f'/world/{world_name}/clock@rosgraph_msgs/msg/Clock[gz.msgs.Clock',
-                    '--ros-args', '-r', f'/world/{world_name}/clock:=/clock'])
+        bridges[5:5] = [
+            f'/model/{PALLET_NAME}/pose@tf2_msgs/msg/TFMessage[gz.msgs.Pose_V',
+            f'/model/{BOX_NAME}/pose@tf2_msgs/msg/TFMessage[gz.msgs.Pose_V',
+        ]
+        bridges.extend(['-r', f'/model/{PALLET_NAME}/pose:={PREFIX}/pallet_pose',
+                        '-r', f'/model/{BOX_NAME}/pose:={PREFIX}/box_pose'])
     gazebo = bridge = node = feedback = None
     initialized = False
     outcome, reason = 'FAILED', 'Startup failed'

@@ -43,7 +43,9 @@ def collision_from_visual(link, visual):
     collision.append(deepcopy(visual.find('geometry')))
 
 
-def add_pose_publisher(item, topic):
+def add_pose_publisher(item):
+    # Gazebo Harmonic's PosePublisher ignores a <topic> element and always
+    # publishes on /model/<model_name>/pose. Keep only supported parameters.
     pose = ET.SubElement(item, 'plugin', filename='gz-sim-pose-publisher-system',
                          name='gz::sim::systems::PosePublisher')
     for key, value in {
@@ -51,7 +53,7 @@ def add_pose_publisher(item, topic):
         'publish_nested_model_pose': 'false', 'publish_visual_pose': 'false',
         'publish_collision_pose': 'false', 'publish_sensor_pose': 'false',
         'use_pose_vector_msg': 'true', 'static_publisher': 'false',
-        'update_frequency': '30', 'topic': topic,
+        'update_frequency': '30',
     }.items():
         text(pose, key, value)
 
@@ -123,7 +125,7 @@ def make_robot():
         for element in plugin.iter():
             if element.text and element.text.startswith('/forklift/'):
                 element.text = PREFIX + element.text[len('/forklift'):]
-    add_pose_publisher(robot, PREFIX + '/pose')
+    add_pose_publisher(robot)
     return robot
 
 
@@ -166,9 +168,9 @@ def build(loaded=False, retrieve_level=None, destination=None, physics_step_ms=1
         # Pallet and carton are ordinary dynamic V1 models. Start with the
         # forks aligned inside the pallet openings, not attached to it.
         assets = ET.parse(ROOT/'robot_assets.sdf')
-        for old, new, height, topic in (
-            ('pallet', PALLET_NAME, .002, '/pallet_pose'),
-            ('test_box', BOX_NAME, .343, '/box_pose'),
+        for old, new, height in (
+            ('pallet', PALLET_NAME, .002),
+            ('test_box', BOX_NAME, .343),
         ):
             item = deepcopy(assets.find(f"model[@name='{old}']"))
             item.set('name', new)
@@ -181,7 +183,7 @@ def build(loaded=False, retrieve_level=None, destination=None, physics_step_ms=1
             else:
                 x = 1.18
             item.find('pose').text = f'{x} 0 {height} 0 0 0'
-            add_pose_publisher(item, PREFIX + topic)
+            add_pose_publisher(item)
             world.append(item)
     rack = model(world, 'empty_reference_rack', (3.0, 0, 0, 0, 0, 0))
     for i, xx in enumerate((-.44, .44)):

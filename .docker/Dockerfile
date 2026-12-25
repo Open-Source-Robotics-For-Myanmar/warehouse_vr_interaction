@@ -58,6 +58,15 @@ RUN set -eux; \
         ros-jazzy-rmw-fastrtps-cpp; \
     rm -rf /var/lib/apt/lists/*
 
+# ---- 2b. Keep base-image ROS libraries ABI-matched to newer nav2 packages ----
+# The base image can carry an older diagnostic_updater than the nav2 packages
+# installed above. nav2_lifecycle_manager then fails with an undefined
+# diagnostic_updater::Updater constructor symbol before Nav2 can activate.
+RUN apt-get -o Acquire::Retries=5 update \
+    && apt-get -o Acquire::Retries=5 install -y --no-install-recommends \
+        --only-upgrade ros-jazzy-diagnostic-updater \
+    && rm -rf /var/lib/apt/lists/*
+
 # ---- 3. Shell profile: source ROS 2 Jazzy for login shells ------------------
 RUN printf '%s\n' 'source /opt/ros/jazzy/setup.bash' \
         > /etc/profile.d/ros-jazzy.sh \

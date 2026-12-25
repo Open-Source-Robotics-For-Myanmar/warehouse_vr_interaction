@@ -25,6 +25,7 @@ fi
 COMMON_ARGS=(
     --file "${SCRIPT_DIR}/Dockerfile"
     --pull=false
+    --network host
     --build-arg "USER_UID=${USER_UID}"
     --build-arg "USER_GID=${USER_GID}"
     --tag "${IMAGE}"
