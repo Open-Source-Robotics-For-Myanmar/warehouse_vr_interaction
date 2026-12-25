@@ -32,6 +32,9 @@ RUN mkdir -p /var/lib/apt/lists/partial \
     && apt-get -o Acquire::Retries=5 install -y --no-install-recommends \
         ca-certificates curl wget git gnupg lsb-release sudo file tar \
         python3-pil python3-yaml iproute2 procps \
+        libopenxr-dev libyaml-cpp-dev \
+        qtbase5-dev qtdeclarative5-dev qtquickcontrols2-5-dev \
+        libx11-dev libxrandr-dev libgl1-mesa-dev libegl1-mesa-dev \
         libgl1 libegl1 libgl1-mesa-dri libxkbcommon-x11-0 \
     && rm -rf /var/lib/apt/lists/*
 

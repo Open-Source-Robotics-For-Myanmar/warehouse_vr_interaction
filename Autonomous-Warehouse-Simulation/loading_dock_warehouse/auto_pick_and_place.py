@@ -281,13 +281,17 @@ class GazeboGui:
 
     args = ('gz', 'sim', '-g', '-v', '3')
 
-    def __init__(self, log, env):
+    def __init__(self, log, env, gui_config=None):
         self.log = log
+        self.gui_config = gui_config
         self.can_retry = env.get('LIBGL_ALWAYS_SOFTWARE') not in ('1', 'true')
         self.process = self.launch(env)
 
     def launch(self, env):
-        return subprocess.Popen(self.args, stdout=self.log, stderr=subprocess.STDOUT,
+        args = list(self.args)
+        if self.gui_config:
+            args += ['--gui-config', self.gui_config]
+        return subprocess.Popen(args, stdout=self.log, stderr=subprocess.STDOUT,
                                 start_new_session=True, env=env)
 
     def poll(self):
@@ -1491,14 +1495,17 @@ def main():
                       f' -> {args.row} row, {plan["rack"]}, level {args.level} ({plan["height"]:.2f} m).'
                       '\nKnown-layout route; wheel/fork commands only. The simulation stays open afterwards.'
                       '\nLog: '+str(logs/'gazebo_trial.log'), flush=True)
+            gui_config = os.environ.get('WAREHOUSE_GZ_GUI_CONFIG')
             gazebo_command = ['gz', 'sim', '-r', '-v', '3']
             if headless_sensors:
                 gazebo_command += ['-s', '--headless-rendering']
+            elif gui_config:
+                gazebo_command += ['--gui-config', gui_config]
             gazebo = subprocess.Popen([*gazebo_command, str(world)], stdout=log,
                                       stderr=subprocess.STDOUT, start_new_session=True,
                                       env=graphics_env)
             if headless_sensors and not args.rviz_only:
-                gazebo_gui = GazeboGui(log, graphics_env)
+                gazebo_gui = GazeboGui(log, graphics_env, gui_config)
             if live_dashboard:
                 if not args.sensor_check:
                     try:
